@@ -2,7 +2,7 @@
 
 <img src="assets/jervil-angelo-banner.svg" alt="Jervil Angelo De Leon — HRIS Technical Support, 2x AWS Certified and 2x OCI Certified. AWS services orbit a floating cloud." width="100%" />
 
-### 2x AWS, 2x OCI & 2x Fortinet Certified | Cloud & Infrastructure Engineering
+### 2x AWS, 2x OCI & 3x Fortinet Certified | Cloud & Infrastructure Engineering
 
 `IT Support Professional` · `AWS/OCI Cloud Technologies` · `Automation` · `Developer`
 
@@ -150,7 +150,7 @@ Amplify manages several of Teolohiya's underlying AWS resources. The service lis
 <a href="https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url"><img src="https://raw.githubusercontent.com/jervilangelo/de-leon-portfolio/e86f7c6b00069f36343a34875e7151ad43d53931/img/nse2.png" width="125" alt="Fortinet NSE 2 Certified in Cybersecurity, earned" /></a>
 <img src="https://raw.githubusercontent.com/jervilangelo/de-leon-portfolio/e86f7c6b00069f36343a34875e7151ad43d53931/img/nse3.png" width="125" alt="Fortinet NSE 3 badge preview" />
 
-[NSE 1 — Earned](https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url) · [NSE 2 — Earned](https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url) · **NSE 3 — Upcoming, verification pending**
+[NSE 1 — Earned](https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url) · [NSE 2 — Earned](https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url) · **NSE 3 — Earned, verification pending**
 
 [Explore my certifications and learning journey →](https://jervilangelo.online/certifications)
 
