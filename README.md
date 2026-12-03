@@ -94,6 +94,12 @@ A live platform that helps Filipino readers discover and list Christian theologi
 
 [**Explore PinansyalPH →**](https://pinansyalph.site/) · [Source code and methodology](https://github.com/jervilangelo/pinansyalph-v2)
 
+### 05 / BantayDNS — Open-source DNS blocklist and dataset
+
+A free, open-source DNS blocklist and dataset for the Philippines, with reviewed domains for pornography and online gambling. Developers, researchers, and network administrators can use its versioned downloads in their own tools and filters.
+
+[**Browse BantayDNS downloads →**](https://jervilangelo.github.io/bantaydns/) · [Source code and dataset documentation](https://github.com/jervilangelo/bantaydns)
+
 ---
 
 ## AWS experience
