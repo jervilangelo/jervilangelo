@@ -80,7 +80,7 @@ A live platform that helps Filipino readers discover and list Christian theologi
 
 **Tools:** Next.js · TypeScript · Tailwind CSS
 
-[**Visit Teolohiya.site →**](https://teolohiya.site) · [Source code and architecture](https://github.com/jervilangelo/teolohiya-repo)
+[**Visit Teolohiya.site →**](https://teolohiya.site) · [Source code and architecture](https://github.com/jervilangelo/teolohiya.site/blob/main/docs/case-study/README.md)
 
 ### 04 / PinansyalPH — Financial literacy tools for Filipinos
 
