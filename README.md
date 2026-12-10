@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/jervil-angelo-banner.svg" alt="Jervil Angelo De Leon — HRIS Technical Support, 2x AWS Certified and 2x OCI Certified. AWS services orbit a floating cloud." width="100%" />
+<img src="assets/jervil-angelo-banner.svg" alt="Jervil Angelo De Leon — HRIS Technical Support; 2x AWS, 3x OCI and 3x Fortinet Certified; 1 Atlassian credential. AWS services orbit a floating cloud." width="100%" />
 
-### 2x AWS, 2x OCI & 3x Fortinet Certified | Cloud & Infrastructure Engineering
+### 2x AWS | 3x OCI | 3x Fortinet | Atlassian Credential
+
+**Cloud & Infrastructure Engineering**
 
 `IT Support Professional` · `AWS/OCI Cloud Technologies` · `Automation` · `Developer`
 
@@ -138,19 +140,27 @@ Amplify manages several of Teolohiya's underlying AWS resources. The service lis
 
 **2x AWS Certified**
 
-<img src="assets/badges/aws-ccp.png" width="125" alt="AWS Certified Cloud Practitioner" /> <img src="assets/badges/aws-ai-practitioner.png" width="125" alt="AWS Certified AI Practitioner" />
+<img src="assets/badges/aws-ccp.png" width="125" alt="AWS Certified Cloud Practitioner badge" /> <img src="assets/badges/aws-ai-practitioner.png" width="125" alt="AWS Certified AI Practitioner badge" />
 
-**2x Oracle Cloud Infrastructure Certified**
+**3x Oracle Cloud Infrastructure Certified**
 
-<img src="assets/badges/oci-associate.png" width="125" alt="OCI Foundations Associate" /> <img src="assets/badges/oci-ai.png" width="125" alt="OCI AI Foundations Associate" />
+<img src="assets/badges/oci-associate.png" width="125" alt="Oracle Cloud Infrastructure Foundations Associate badge" /> <img src="assets/badges/oci-ai.png" width="125" alt="Oracle Cloud Infrastructure AI Foundations Associate badge" /> <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=DEC3D447255DA444302BC82C357B1D6A0683BAC00377B8927ECFA320C5537014"><img src="assets/badges/oci-arch.png" width="125" alt="Oracle Cloud Infrastructure Certified Architect Associate badge — view verification" /></a>
 
-**Fortinet Network Security Certifications**
+**3x Fortinet Certified**
 
-<a href="https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url"><img src="https://raw.githubusercontent.com/jervilangelo/de-leon-portfolio/e86f7c6b00069f36343a34875e7151ad43d53931/img/nse1.png" width="125" alt="Fortinet NSE 1 Certified in Cybersecurity, earned" /></a>
-<a href="https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url"><img src="https://raw.githubusercontent.com/jervilangelo/de-leon-portfolio/e86f7c6b00069f36343a34875e7151ad43d53931/img/nse2.png" width="125" alt="Fortinet NSE 2 Certified in Cybersecurity, earned" /></a>
-<img src="https://raw.githubusercontent.com/jervilangelo/de-leon-portfolio/e86f7c6b00069f36343a34875e7151ad43d53931/img/nse3.png" width="125" alt="Fortinet NSE 3 badge preview" />
+<a href="https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url"><img src="assets/badges/nse1.png" width="125" alt="Fortinet NSE 1 Certified in Cybersecurity badge — view verification" /></a>
+<a href="https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url"><img src="assets/badges/nse2.png" width="125" alt="Fortinet NSE 2 Certified in Cybersecurity badge — view verification" /></a>
+<a href="https://www.credly.com/badges/88288ecf-89ec-43d5-9ec9-40a56e97117e"><img src="assets/badges/nse3.png" width="125" alt="Fortinet NSE 3 Certified in Cybersecurity badge — view verification" /></a>
 
-[NSE 1 — Earned](https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url) · [NSE 2 — Earned](https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url) · **NSE 3 — Earned, verification pending**
+[NSE 1 — Verify](https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url) · [NSE 2 — Verify](https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url) · [NSE 3 — Verify](https://www.credly.com/badges/88288ecf-89ec-43d5-9ec9-40a56e97117e)
+
+**1x Atlassian Credential**
+
+<a href="https://cp.certmetrics.com/atlassian/en/public/badge/c?id=712020:f494118e-49cd-4fa1-94cd-59c07d0f06c4&amp;ccat=73&amp;date=2026-12-9"><img src="assets/badges/jsm-badge.png" width="125" alt="Atlassian Jira Service Management Fundamentals with AI credential badge — earned December 9, 2026; view verification" /></a>
+
+[Jira Service Management Fundamentals with AI — Verify](https://cp.certmetrics.com/atlassian/en/public/badge/c?id=712020:f494118e-49cd-4fa1-94cd-59c07d0f06c4&ccat=73&date=2026-12-9) · Earned December 9, 2026
+
+**9 credentials** · 2 AWS · 3 OCI · 3 Fortinet · 1 Atlassian
 
 [Explore my certifications and learning journey →](https://jervilangelo.online/certifications)
 

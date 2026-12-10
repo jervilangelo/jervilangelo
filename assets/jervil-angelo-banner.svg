@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title description">
 <title id="title">Jervil Angelo De Leon — Cloud and Infrastructure</title>
-<desc id="description">HRIS Technical Support · 2x AWS Certified &amp; 2x OCI Certified · Cloud &amp; Infrastructure Projects. AWS services orbit a softly shaded cloud, including AWS Lambda, S3, EC2, DynamoDB, and CloudWatch icons.</desc>
+<desc id="description">HRIS Technical Support · 2x AWS, 3x OCI, 3x Fortinet Certified &amp; 1 Atlassian credential · Cloud &amp; Infrastructure Projects. AWS services orbit a softly shaded cloud, including AWS Lambda, S3, EC2, DynamoDB, and CloudWatch icons.</desc>
 <defs>
   <radialGradient id="glow"><stop stop-color="#8fa68e" stop-opacity=".18"/><stop offset="1" stop-color="#8fa68e" stop-opacity="0"/></radialGradient>
   <radialGradient id="shadow"><stop stop-opacity=".5"/><stop offset="1" stop-opacity="0"/></radialGradient>
@@ -123,8 +123,8 @@
 <text x="64" y="269" fill="#f1f1ef" font-size="68" font-weight="500" letter-spacing="-3">De Leon<tspan fill="#8fa68e">.</tspan></text>
 <text x="67" y="322" fill="#a9bfa8" font-size="23">Building my way into the cloud.</text>
 <path d="M66 358h770" stroke="#3a3a37"/>
-<text x="66" y="398" fill="#f1f1ef" font-size="21">HRIS Technical Support · 2x AWS Certified &amp; 2x OCI Certified ·</text>
-<text x="66" y="432" fill="#f1f1ef" font-size="21">Cloud &amp; Infrastructure Projects</text>
+<text x="66" y="398" fill="#f1f1ef" font-size="21">HRIS Technical Support · 2x AWS | 3x OCI | 3x Fortinet ·</text>
+<text x="66" y="432" fill="#f1f1ef" font-size="21">1 Atlassian credential · Cloud &amp; Infrastructure Projects</text>
 <text x="66" y="505" fill="#a3a49f" font-size="16">jervilangelo.github.io/de-leon-portfolio</text>
 <circle cx="882" cy="500" r="4" fill="#8fa68e"/>
 <text x="897" y="505" fill="#a3a49f" font-size="13" letter-spacing="2">AWS + OCI</text>
