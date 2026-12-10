@@ -2,7 +2,7 @@
 
 <img src="assets/jervil-angelo-banner.svg" alt="Jervil Angelo De Leon — HRIS Technical Support; 2x AWS, 3x OCI and 3x Fortinet Certified; 1 Atlassian credential. AWS services orbit a floating cloud." width="100%" />
 
-### 2x AWS | 3x OCI | 3x Fortinet | Atlassian Credential
+### 2x AWS | 3x OCI | NSE 3
 
 **Cloud & Infrastructure Engineering**
 
